@@ -66,7 +66,7 @@
   async function makePdf(kind, fd){
     const logo=await logoBytes();
     let c='';
-    if(logo){ c += 'q 92 0 0 92 45 660 cm /Im1 Do Q\n'; }
+    f(logo){ c += 'q 72 0 0 72 55 700 cm /Im1 Do Q\n'; }
     c += text(155,735,22,"HALL'S DRIVING",true,'.83 .65 .17');
     c += text(155,714,11,'212 Wall St · Gadsden, AL 35904 · (256) 543-3738',true,'0 0 0');
     c += line(40,695,572,695,'.71 .16 .16',2);
