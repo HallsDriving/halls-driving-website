@@ -1,3 +1,5 @@
+const crypto = require("crypto");
+
 exports.handler = async function (event) {
   const headers = {
 
@@ -246,6 +248,33 @@ exports.handler = async function (event) {
     const registrations = await registrationResponse.json();
 
     const registration = registrations[0];
+
+const isOnline = String(data.course_type || "")
+  .toLowerCase()
+  .includes("online");
+
+if (isOnline && registration?.id) {
+  const accessToken = crypto.randomBytes(32).toString("hex");
+
+  const accessResponse = await fetch(
+    `${SUPABASE_URL}/rest/v1/online_course_access`,
+    {
+      method: "POST",
+      headers: supabaseHeaders,
+      body: JSON.stringify({
+        registration_id: registration.id,
+        access_token: accessToken
+      })
+    }
+  );
+
+  if (!accessResponse.ok) {
+    console.error(
+      "Online course access insert failed:",
+      await accessResponse.text()
+    );
+  }
+}
 
     return {
 
