@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hall's Driving Backend Test</title>
+</head>
+<body>
+
+  <h1>Hall's Driving Backend Test</h1>
+  <button id="testButton">Send Fake Registration</button>
+  <p id="result"></p>
+
+  <script>
+    document.getElementById("testButton").addEventListener("click", async () => {
+      const result = document.getElementById("result");
+      result.textContent = "Sending test...";
+
+      const fakeRegistration = {
+        first_name: "Test",
+        last_name: "Student",
+        date_of_birth: "2000-01-01",
+        phone: "2565550100",
+        email: "teststudent@example.com",
+        street_address: "123 Test Street",
+        city: "Test City",
+        state: "AL",
+        zip_code: "35901",
+        course_type: "In Person",
+        class_date: "2026-09-01",
+        court_document_number: "TEST-12345",
+        court_or_agency: "Test Court",
+        county: "Etowah",
+        due_date: "2026-09-30",
+        notes: "Backend test only"
+      };
+
+      try {
+        const response = await fetch(
+          "/.netlify/functions/submit-registration",
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify(fakeRegistration)
+          }
+        );
+
+        const data = await response.json();
+
+        if (response.ok) {
+          result.textContent =
+            "SUCCESS! Registration ID: " + data.registration_id;
+        } else {
+          result.textContent =
+            "ERROR: " + (data.error || "Unknown error");
+        }
+      } catch (error) {
+        result.textContent = "ERROR: " + error.message;
+      }
+    });
+  </script>
+
+</body>
+</html>
