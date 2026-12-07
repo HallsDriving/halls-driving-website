@@ -14,7 +14,7 @@
     "instructor_photo_2": "/assets/terry-original-clean.jpg"
   },
   "classes": {
-    "schedule_heading": "2026 AVAILABLE CLASS DATES",
+    "schedule_heading": "AVAILABLE CLASS DATES",
     "class_times": [
       {
         "title": "Tuesday Evening",
@@ -25,102 +25,29 @@
         "time": "9:30 AM\u20131:30 PM"
       }
     ],
-    "dates": [
-      {
-        "date": "2026-07-07",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-07-08",
-        "session": "Morning",
-        "status": "Available"
-      },
-      {
-        "date": "2026-07-21",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-08-04",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-08-05",
-        "session": "Morning",
-        "status": "Available"
-      },
-      {
-        "date": "2026-08-18",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-09-01",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-09-02",
-        "session": "Morning",
-        "status": "Available"
-      },
-      {
-        "date": "2026-09-15",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-09-29",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-10-13",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-10-14",
-        "session": "Morning",
-        "status": "Available"
-      },
-      {
-        "date": "2026-10-27",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-11-03",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-11-04",
-        "session": "Morning",
-        "status": "Available"
-      },
-      {
-        "date": "2026-11-17",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-12-01",
-        "session": "Evening",
-        "status": "Available"
-      },
-      {
-        "date": "2026-12-02",
-        "session": "Morning",
-        "status": "Available"
-      },
-      {
-        "date": "2026-12-15",
-        "session": "Evening",
-        "status": "Available"
-      }
+"dates": [
+      {"date": "2026-12-01", "session": "Evening", "status": "Available"},
+      {"date": "2026-12-02", "session": "Morning", "status": "Available"},
+      {"date": "2026-12-15", "session": "Evening", "status": "Available"},
+      {"date": "2027-01-05", "session": "Evening", "status": "Available"},
+      {"date": "2027-01-06", "session": "Morning", "status": "Available"},
+      {"date": "2027-01-19", "session": "Evening", "status": "Available"},
+      {"date": "2027-02-02", "session": "Evening", "status": "Available"},
+      {"date": "2027-02-03", "session": "Morning", "status": "Available"},
+      {"date": "2027-02-16", "session": "Evening", "status": "Available"},
+      {"date": "2027-03-02", "session": "Evening", "status": "Available"},
+      {"date": "2027-03-03", "session": "Morning", "status": "Available"},
+      {"date": "2027-03-16", "session": "Evening", "status": "Available"},
+      {"date": "2027-03-30", "session": "Evening", "status": "Available"},
+      {"date": "2027-04-13", "session": "Evening", "status": "Available"},
+      {"date": "2027-04-14", "session": "Morning", "status": "Available"},
+      {"date": "2027-04-27", "session": "Evening", "status": "Available"},
+      {"date": "2027-05-11", "session": "Evening", "status": "Available"},
+      {"date": "2027-05-12", "session": "Morning", "status": "Available"},
+      {"date": "2027-05-25", "session": "Evening", "status": "Available"},
+      {"date": "2027-06-08", "session": "Evening", "status": "Available"},
+      {"date": "2027-06-09", "session": "Morning", "status": "Available"},
+      {"date": "2027-06-22", "session": "Evening", "status": "Available"}
     ],
     "online_course_notice": "Online defensive driving courses are coming soon. Please check back for updates or contact Hall's Driving for more information."
   },
